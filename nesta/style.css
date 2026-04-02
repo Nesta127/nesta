@@ -2,19 +2,19 @@ body{
     background-color: black;
 }
 
-.github{
+#github{
     color: grey;
     border-radius: 90px;
     border-color: white;
 }
 
-.linkedin{
+#linkedin{
     color: grey;
     border-radius: 90px;
     border-color: white;
 }
 
-.whatsapp{
+#whatsapp{
     color: grey;
     border-radius: 90px;
     border-color: white;
